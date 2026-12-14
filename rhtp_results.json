@@ -1616,9 +1616,9 @@
     "whatItIs": "The BRIDGE programme, $16M in pilot money capped at $2M per organization. Applicants must already be serving Mississippi rural patients, the applicant class leans nonprofit, and telehealth added to an existing practice is explicitly ineligible."
   },
   {
-    "applicationDeadline": "OPEN: Workforce Retention and Enablers provider proposal window Nov 2 - Nov 22, 2026 (through your local ToRCH Care Hub). Digital Backbone Provider Application open, no published deadline.",
-    "applicationLink": "https://dss.mo.gov/mhd/rural-health",
-    "applicationOpenDate": "Workforce Retention and Enablers opened Nov 2, 2026",
+    "applicationDeadline": "Digital Innovation (Category 4): Dec 16, 2026 - Jan 13, 2027, awards Feb 12, 2027. Digital Backbone and Ambient AI (Categories 1-3) closes Dec 16, 2026.",
+    "applicationLink": "https://dss.mo.gov/mhd/rural-health/backbone",
+    "applicationOpenDate": "Digital Innovation (Category 4) opens Dec 16, 2026",
     "awardAmount": "$216,276,818",
     "bucket": 4,
     "bucketConfidence": "confirmed",
@@ -1626,12 +1626,12 @@
     "cmsApplicationUrl": "https://mydss.mo.gov/sites/mydss/files/media/pdf/2025/11/RHTP%20Application%20Narrative.pdf",
     "directApply": true,
     "directApplyWhy": "A dedicated RHTP vendor page tells vendors to register and bid.",
-    "fitBasis": "Digital Backbone Category 4 invites custom digital health proposals.",
+    "fitBasis": "Digital Innovation (Category 4) invites provider-proposed projects, and the FAQ names diabetes prevention and management, chronic disease remote monitoring, and telehealth as eligible.",
     "fitTags": [
       "tech"
     ],
     "fundingOpportunityPosted": "Active (Rolling)",
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-12-14",
     "leadAgency": "Missouri Department of Social Services",
     "nextSteps": [
       {
@@ -1647,6 +1647,10 @@
         "label": "Aggregated Hub proposals due to HCT"
       },
       {
+        "date": "2026-12-16",
+        "label": "Digital Innovation (Category 4) applications open; Digital Backbone and Ambient AI applications close"
+      },
+      {
         "date": "2026-12-18",
         "label": "HCT review complete, RHTO final approval, participation agreements signed"
       },
@@ -1655,12 +1659,20 @@
         "label": "CMS deadline for signed participation agreements"
       },
       {
+        "date": "2027-01-13",
+        "label": "Digital Innovation (Category 4) applications close"
+      },
+      {
+        "date": "2027-02-12",
+        "label": "Digital Innovation (Category 4) award announcement"
+      },
+      {
         "date": "",
-        "label": "Admin, not a lead: register in Missouri state procurement and identify a ToRCH Hub Anchor for a Digital Backbone Category 4 proposal"
+        "label": "Admin, not a lead: find a Missouri rural clinic, FQHC, or local public health agency with a certified EHR and an HIE or FHIR R4 connection to submit a Category 4 application with Vivo; questions to digitalbackbone@mohct.org"
       }
     ],
-    "notes": "Five dated items since Nov 4 alone: Missouri secured $218M in Year 2 funding (Nov 10), committed $216M in Year 1 investments (Nov 12), announced over $55M in new funding (Nov 6), opened an ~$11M Workforce Retention and Enablers round, and launched a Digital Backbone Provider Application. The $11M workforce round is about recruiting and retaining rural staff - housing, transportation, training, workplace support - so despite being the newest money it is not a Vivo fit. The opening is the Digital Backbone's Category 4 'Digital Innovation,' which 'provides healthcare organizations with the opportunity to propose customized digital health initiatives aligned with the goals of the RHTP' - broad enough to carry a virtual group-programming proposal submitted by a Missouri provider with Vivo as delivery partner. Missouri splits its answer on vendor access more clearly than any other state. For grant-style funds the answer is no: money flows through 27 ToRCH Care Hubs, each allocated about $412,000 over two program years, and eligible participants are rural hospitals, clinics, behavioral health organizations, EMS agencies, pharmacies, other providers and community partners working through their Hub. For vendor procurement the answer is yes: Missouri maintains a dedicated RHTP vendor page telling vendors to register through the appropriate state procurement system, monitor RHTP procurements and submit proposals, naming data, analytics, reporting and performance measurement among its needs. Nothing currently posted matches Vivo, but the channel is real. Year 1 award $216,276,817.66. Program is branded ToRCH Care with a published Hub boundaries map; each Hub has an Anchor, Leadership Board and Program Coordinator. Digital Backbone has four digital maturity categories, Category 1 being facilities with no certified EHR and Category 4 Digital Innovation. Caution: two Nov 2026 press-release URLs linked from the state timeline table 404; the govdelivery bulletin copies work. CMS emailed states Oct 30, 2026 that the competitive portion of Year 2 was delayed (base allocation available); on Nov 9, 2026 CMS announced full per-state FY2027 awards totaling ~$10B. Budget Period 2 runs Oct 31, 2026 - Oct 30, 2027.",
-    "opportunityType": "Rolling MIH-CP subawards (MEMSA). Closed: Virtual Care Expansion RFI (Sept 9; watch for a follow-on procurement), Smart Growth IFB, Home Visiting, and Rural Medical Clerkship.",
+    "notes": "Dec 14, 2026: Missouri published dates and rules for Digital Innovation (Category 4) on its Digital Backbone page. Applications run Dec 16, 2026 - Jan 13, 2027, with review through Feb 10 and awards announced Feb 12, 2027. The Category 4 application aid (v2, Dec 10) scores six parts: metrics 25%, impact and reach 20%, feasibility 15%, capacity and partnerships 15%, sustainability and value 15%, and scalability 10%. Applicants pick up to three CMS metrics or RHTP goals; the closest to Vivo are Metric 1.2 (A1c above 9%), 1.3 (uncontrolled hypertension), and 1.11 (ER visits for chronic disease flare-ups). Funding is for one year only, needs a 20% cash or in-kind match, and allows up to 8% administrative costs; no award cap is published. To apply, an organization must run a certified EHR or clinical documentation system and have an active FHIR R4 endpoint or a connection to LACIE, SHINE, Tiger Institute, or VHIEC. The FAQ (Dec 7) says a technology vendor cannot apply on its own but may help an eligible Missouri rural provider prepare an application, the match may come from a third-party partner subject to State approval, community-based organizations providing health care or coordination count as 'Other Rural Provider', and diabetes prevention and management, non-maternal remote patient monitoring, and telehealth projects can be proposed under Category 4. Questions go to digitalbackbone@mohct.org. The separate Digital Backbone and Ambient AI application (Categories 1-3) closes Dec 16 and funds EHR, interoperability, and AI scribe support, not programs. Five dated items since Nov 4 alone: Missouri secured $218M in Year 2 funding (Nov 10), committed $216M in Year 1 investments (Nov 12), announced over $55M in new funding (Nov 6), opened an ~$11M Workforce Retention and Enablers round, and launched a Digital Backbone Provider Application. The $11M workforce round is about recruiting and retaining rural staff - housing, transportation, training, workplace support - so despite being the newest money it is not a Vivo fit. The opening is the Digital Backbone's Category 4 'Digital Innovation,' which 'provides healthcare organizations with the opportunity to propose customized digital health initiatives aligned with the goals of the RHTP' - broad enough to carry a virtual group-programming proposal submitted by a Missouri provider with Vivo as delivery partner. Missouri splits its answer on vendor access more clearly than any other state. For grant-style funds the answer is no: money flows through 27 ToRCH Care Hubs, each allocated about $412,000 over two program years, and eligible participants are rural hospitals, clinics, behavioral health organizations, EMS agencies, pharmacies, other providers and community partners working through their Hub. For vendor procurement the answer is yes: Missouri maintains a dedicated RHTP vendor page telling vendors to register through the appropriate state procurement system, monitor RHTP procurements and submit proposals, naming data, analytics, reporting and performance measurement among its needs. Nothing currently posted matches Vivo, but the channel is real. Year 1 award $216,276,817.66. Program is branded ToRCH Care with a published Hub boundaries map; each Hub has an Anchor, Leadership Board and Program Coordinator. Digital Backbone has four digital maturity categories, Category 1 being facilities with no certified EHR and Category 4 Digital Innovation. Caution: two Nov 2026 press-release URLs linked from the state timeline table 404; the govdelivery bulletin copies work. CMS emailed states Oct 30, 2026 that the competitive portion of Year 2 was delayed (base allocation available); on Nov 9, 2026 CMS announced full per-state FY2027 awards totaling ~$10B. Budget Period 2 runs Oct 31, 2026 - Oct 30, 2027.",
+    "opportunityType": "Digital Backbone: Digital Innovation (Category 4, provider-proposed projects, Dec 16 - Jan 13), Categories 1-3 and Ambient AI (closes Dec 16), and a maternal remote patient monitoring pilot (Dec 16 - Jan 13). Rolling MIH-CP subawards (MEMSA). Closed: Workforce Retention and Enablers (Nov 22), Virtual Care Expansion RFI (Sept 9; watch for a follow-on procurement), Smart Growth IFB, Home Visiting, and Rural Medical Clerkship.",
     "programAddress": "Missouri Department of Social Services, MO HealthNet Division, 615 Howerton Court, P.O. Box 6500, Jefferson City, MO 65102-6500",
     "programName": "ToRCH Care (Transformation of Rural Community Health Care)",
     "programPageUrl": "https://dss.mo.gov/mhd/rural-health",
@@ -1668,18 +1680,28 @@
     "requiresPartnerNote": "Grant money flows through 27 regional hubs to Missouri providers; a hub decides who is in.",
     "rfps": [
       {
-        "desc": "Provider technology funding in four digital-maturity categories; Category 4 allows custom digital health proposals.",
-        "due": "Open - no deadline; webinar Nov 17",
-        "name": "Digital Backbone Provider Application",
+        "name": "Digital Innovation (Category 4)",
+        "due": "Dec 16, 2026 - Jan 13, 2027",
+        "desc": "Provider-proposed digital health projects scored on CMS metrics such as A1c above 9%, uncontrolled blood pressure, and ER visits for chronic disease flare-ups. One-year funding, 20% match (a third party may supply it, subject to State approval), no published cap. The applicant must be a Missouri rural provider with a certified EHR and an active FHIR R4 or HIE connection; a vendor cannot apply on its own but may help prepare the application.",
+        "tags": [
+          "tech",
+          "chronic"
+        ],
+        "url": "https://dss.mo.gov/mhd/rural-health/backbone"
+      },
+      {
+        "name": "Digital Backbone and Ambient AI (Categories 1-3)",
+        "due": "Closes Dec 16, 2026",
+        "desc": "EHR, interoperability, and Ambient AI support for rural providers, sorted by digital maturity.",
         "tags": [
           "tech"
         ],
-        "url": "https://dss.mo.gov/mhd/rural-health"
+        "url": "https://dss.mo.gov/mhd/rural-health/backbone"
       },
       {
-        "desc": "About $11M through the hubs for recruiting and retaining rural staff.",
-        "due": "Provider proposals Nov 2-22, 2026",
         "name": "Workforce Retention and Enablers",
+        "due": "Closed Nov 22, 2026",
+        "desc": "About $11M through the hubs for recruiting and retaining rural staff.",
         "url": "https://dss.mo.gov/mhd/rural-health"
       }
     ],
