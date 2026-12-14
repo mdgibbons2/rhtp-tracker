@@ -409,62 +409,72 @@
     "whatItIs": "$154M, but Connecticut may only fund the 31 proposals inside its own federally approved application - nothing outside that list is fundable. Three of the 31 are aging projects: a 10-week exercise and falls programme in up to 30 rural senior centres, a PACE hub for rural dual-eligibles, and a digital access programme for rural older adults."
   },
   {
-    "applicationDeadline": "",
-    "applicationLink": "",
-    "applicationOpenDate": "",
+    "applicationDeadline": "Part 1 due January 15, 2027 at 5:00 pm ET (rolling review - earlier applications hear back sooner). Part 2 is by invitation with its own due date.",
+    "applicationLink": "https://apply.delawareruralhealth.com/",
+    "applicationOpenDate": "December 7, 2026",
     "awardAmount": "$157,394,964",
     "bucket": 2,
     "bucketConfidence": "confirmed",
-    "bucketReason": "Catalyst fund. The Delaware Rural Health Challenge carries $5M and the cleanest eligibility language anywhere - 'U.S.-based startups', no in-state nexus. But its accelerator operator is not confirmed, no startup window exists, and every dollar must be spent by Sept 30, 2027. Delaware's other vendor lines are telehealth hardware and food infrastructure, neither of which is ours. No aging content in any of its 15 initiatives.",
+    "bucketReason": "Catalyst fund, now open. The Delaware Rural Health Challenge accepted applications from Dec 7, 2026, Part 1 due Jan 15, 2027. Eligibility is the cleanest anywhere - US-based and US-owned, no Delaware entity, office or partner required - and Track 1 names aging-related independence and caregiver support outright. Two caveats cut the value: the per-company ceiling for software is $375,000, not $5M, and applicants must be proof of concept through MVP and 'not yet a fully commercial product', which Vivo may fail. Delaware's other vendor lines are telehealth hardware and food infrastructure, neither of which is ours.",
     "cmsApplicationUrl": "",
     "directApply": true,
-    "directApplyWhy": "Catalyst fund recruits U.S.-based startups with no in-state nexus.",
-    "fitBasis": "Telehealth and remote patient monitoring is a designated vendor line.",
+    "directApplyWhy": "Catalyst fund recruits US-based startups directly, no in-state nexus. Confirmed open Dec 14, 2026.",
+    "fitBasis": "Track 1 of the Delaware Rural Health Challenge names aging-related independence and caregiver support, plus chronic condition self-management, medication adherence, nutrition, and health literacy. Telehealth and remote patient monitoring is also a designated DHSS vendor line.",
     "fitTags": [
-      "tech"
+      "tech",
+      "chronic",
+      "aging"
     ],
-    "fundingOpportunityPosted": "No - Notifications Expected",
-    "lastUpdated": "2026-12-12",
+    "fundingOpportunityPosted": "Yes",
+    "lastUpdated": "2026-12-14",
     "leadAgency": "Delaware Department of Health and Social Services / Division of Public Health",
     "nextSteps": [
+      {
+        "date": "2026-12-16",
+        "label": "Free online info session, 12:00 pm ET. Ask the program team whether a live commercial program fails the \"not yet a fully commercial product\" test before investing in Part 2."
+      },
+      {
+        "date": "2027-01-15",
+        "label": "Delaware Rural Health Challenge Part 1 due 5:00 pm ET. Five-minute pass/fail screen; rolling review, so apply early."
+      },
       {
         "date": "2027-01-11",
         "label": "DCF Value-Based Care Readiness RFP, rolling deadline 2 at 12 pm ET (then Feb 11 and Feb 28, 2027). Community-based organizations lead; Vivo needs a Kent or Sussex County CBO partner."
       },
       {
         "date": "",
-        "label": "Find the Delaware Rural Health Challenge / Innovate Delaware accelerator dates and eligibility - highest-value unresolved item in the state"
-      },
-      {
-        "date": "",
         "label": "Watch bidcondocs.delaware.gov for the telehealth/RPM ($5M), CGM pilot ($950K) and Food Is Medicine ($1.65M) vendor competitions"
       }
     ],
-    "notes": "STATUS DOWNGRADE: the DHSS RHTP page no longer shows any open application. It lists 15 initiatives with Year 1 budgets and funding mechanisms but no deadlines and no live opportunities; the initial RFPs date to Feb 9, 2026. Delaware nonetheless holds some of the best-matched money in the country for Vivo. Three Year 1 initiatives are designated for vendor competition: Telehealth and remote patient monitoring, $5,000,000, competitive awards to vendors; Continuous glucose monitoring pilot, $950,000, competitive award to a vendor; and Food Is Medicine infrastructure, $1,648,000, competitive award to a vendor. Value-based care transformation ($24.3M for rural providers and FQHCs) is a partnering route. One underrated line: Libraries, $1,835,000, competitive awards to rural libraries for telehealth patient support - Vivo's virtual small-group format maps well onto library-hosted telehealth sites as a subcontract. Separately, Innovate Delaware launched the Delaware Rural Health Challenge with DPP on Aug 3, 2026: a reverse-pitch health technology accelerator backed by up to $25M over five years plus a $5M Rural Health Tech Catalyst Fund making annual grants to startups. That is Delaware's rural technology catalyst analogue and the most Vivo-shaped vehicle in the state, but no application dates or eligibility detail could be verified and no URL is recorded here rather than guess one. Procurement runs through bidcondocs.delaware.gov. Year 1 award ~$160M against a request of up to $1B. Note Delaware funds are only awarded once CMS approves the budget and an agreement is signed. CMS emailed states Oct 30, 2026 that the competitive portion of Year 2 was delayed (base allocation available); on Nov 9, 2026 CMS announced full per-state FY2027 awards totaling ~$10B. CMS has not publicly addressed whether the delayed competitive money is inside those figures. Budget Period 2 runs Oct 31, 2026 - Oct 30, 2027.\n\nDEC 12, 2026 - NEW PARTNER ROUTE: Delaware Community Foundation, with DHSS, is distributing about $13M in rolling RHTP grants ($50K-$5M) for value-based care readiness in Kent and Sussex Counties. Scope includes technology and data infrastructure, plus 'identifying disease earlier, through screening, prevention, and proactive management of chronic conditions'. The RFP is focused on community-based organizations; DHSS says future opportunities will target primary care practices. Monthly deadlines: Dec 11, 2026; Jan 11, Feb 11 and Feb 28, 2027, each at noon ET. Source: https://delcf.org/news/the-dcf-will-distribute-13-million-for-rural-health-transformation-program/ . Separate from the Rural Health Challenge catalyst fund, which still has no startup window.",
-    "opportunityType": "RFP - Rural Tech Catalyst Fund Program Operator (Delaware Rural Health Challenge), issued by Delaware Prosperity Partnership with DHSS; downstream $5M Catalyst Fund for startups to follow",
+    "notes": "STATUS DOWNGRADE: the DHSS RHTP page no longer shows any open application. It lists 15 initiatives with Year 1 budgets and funding mechanisms but no deadlines and no live opportunities; the initial RFPs date to Feb 9, 2026. Delaware nonetheless holds some of the best-matched money in the country for Vivo. Three Year 1 initiatives are designated for vendor competition: Telehealth and remote patient monitoring, $5,000,000, competitive awards to vendors; Continuous glucose monitoring pilot, $950,000, competitive award to a vendor; and Food Is Medicine infrastructure, $1,648,000, competitive award to a vendor. Value-based care transformation ($24.3M for rural providers and FQHCs) is a partnering route. One underrated line: Libraries, $1,835,000, competitive awards to rural libraries for telehealth patient support - Vivo's virtual small-group format maps well onto library-hosted telehealth sites as a subcontract. Separately, Innovate Delaware launched the Delaware Rural Health Challenge with DPP on Aug 3, 2026: a reverse-pitch health technology accelerator backed by up to $25M over five years plus a $5M Rural Health Tech Catalyst Fund making annual grants to startups. That is Delaware's rural technology catalyst analogue and the most Vivo-shaped vehicle in the state, but no application dates or eligibility detail could be verified and no URL is recorded here rather than guess one. Procurement runs through bidcondocs.delaware.gov. Year 1 award ~$160M against a request of up to $1B. Note Delaware funds are only awarded once CMS approves the budget and an agreement is signed. CMS emailed states Oct 30, 2026 that the competitive portion of Year 2 was delayed (base allocation available); on Nov 9, 2026 CMS announced full per-state FY2027 awards totaling ~$10B. CMS has not publicly addressed whether the delayed competitive money is inside those figures. Budget Period 2 runs Oct 31, 2026 - Oct 30, 2027.\n\nDEC 12, 2026 - NEW PARTNER ROUTE: Delaware Community Foundation, with DHSS, is distributing about $13M in rolling RHTP grants ($50K-$5M) for value-based care readiness in Kent and Sussex Counties. Scope includes technology and data infrastructure, plus 'identifying disease earlier, through screening, prevention, and proactive management of chronic conditions'. The RFP is focused on community-based organizations; DHSS says future opportunities will target primary care practices. Monthly deadlines: Dec 11, 2026; Jan 11, Feb 11 and Feb 28, 2027, each at noon ET. Source: https://delcf.org/news/the-dcf-will-distribute-13-million-for-rural-health-transformation-program/ . Separate from the Rural Health Challenge catalyst fund, which still has no startup window.\n\nDEC 14, 2026 - OPEN. The Delaware Rural Health Challenge launched its own site at delawareruralhealth.com and began accepting applications on Dec 7, 2026. Part 1 is a five-minute pass/fail eligibility screen due Jan 15, 2027 at 5:00 pm ET, reviewed on a rolling basis; Part 2 is by invitation with templates and a short intake call. FedTech is the contracted program operator, resolving the open question of who runs the accelerator. Free online info sessions are Dec 16, Jan 6 and Jan 20, all at 12:00 pm ET and all recorded.\nTwo corrections to earlier assumptions. First, the $5M is spread across up to 12 organizations, not awarded to one: the per-company ceiling is $375K for software and light digital tools, $450K for connected devices and remote monitoring, and $670K for hardware or regulated devices, with a further $500K of the fund reserved for organizations making a substantive commitment to rural Delaware. Second, there is a maturity gate that may disqualify Vivo: applicants must be proof of concept through MVP, at technology readiness level 4 or higher, and explicitly 'not yet a fully commercial product'. Age (under 10 years) and funding raised (under $50M) are not a problem. This single eligibility question should be put to DRHC@fedtech.io or asked on the Dec 16 call before any Part 2 effort.\nScope is otherwise the strongest match of any catalyst fund: Track 1, continuity of care between healthcare encounters, lists 'aging-related independence and caregiver support' alongside chronic condition self-management, medication adherence, nutrition and health literacy. Track 2 covers understandable, trusted and timely care. Solutions must be consumer-facing and technology-driven, evidence-based and measurable. No Delaware entity, office or partner is required, but three Health System Days in Delaware (April, May, July 2027) and a mid-September closing event are mandatory, and milestone work must run with rural Delaware users or sites. Scoring is out of 100: progress achievable in the period 20, rural health impact 20, challenge statement alignment 15, execution capacity 15, technology readiness 10, commercialization potential 10, contribution to Delaware 10. Delaware Prosperity Partnership selects and signs every award after CMS reviews the finalists.",
+    "opportunityType": "Delaware Rural Health Challenge - $5M Rural Tech Catalyst Fund, open to US health tech startups with no in-state requirement. Operated by FedTech for Delaware Prosperity Partnership with DHSS. Separately, DCF Value-Based Care Readiness grants are a rolling partner route.",
     "planNextSteps": [
-      "Email CatalystFund@ChooseDelaware.com to get on the startup notification list.",
-      "Nothing to apply to yet: the accelerator operator has to be contracted and publish its Challenge Statements first. Every dollar must be spent by Sept 30, 2027, so when it moves it will move fast."
+      "Register for the Dec 16 info session at delawareruralhealth.com and ask whether a commercially live program is eligible - that single answer decides whether Delaware is worth any further effort.",
+      "If eligible, file Part 1 immediately. It takes about five minutes and needs only founding date, funding raised to date, product type, and readiness level with one line of evidence. Review is rolling.",
+      "Size the prize honestly before committing: software caps at $375,000, paid 20/20/25/35 against kickoff, technical validation, a Delaware deployment, and a measured health outcome from about six weeks of data, all by Sept 30, 2027.",
+      "Budget for three mandatory Health System Days in Delaware (April, May, July 2027) and a mid-September closing event."
     ],
     "programAddress": "Office of Governor Matt Meyer, 150 Martin Luther King Jr Blvd South, Dover, DE 19901",
     "programName": "Delaware Rural Health Transformation Program",
     "programPageUrl": "https://dhss.delaware.gov/dph/rural-health-transformation-program/",
     "requiresPartner": "No",
-    "requiresPartnerNote": "The fund says it will recruit 'U.S.-based startups' with no Delaware entity, domicile or in-state partner requirement.",
+    "requiresPartnerNote": "Confirmed Dec 14, 2026 on the program site: organizations from anywhere in the US can apply and a Delaware office is not required. Selected organizations must run milestone work with rural Delaware users or sites and attend three mandatory Health System Days in Delaware (April, May and July 2027) plus a mid-September closing event. A substantive commitment to rural Delaware earns a preference, and $500,000 of the fund is reserved for it.",
     "rfps": [
       {
-        "desc": "Up to $5M, milestone-based and non-dilutive, run by Delaware Prosperity Partnership through a contracted accelerator operator.",
-        "due": "No startup window yet",
-        "name": "Delaware Rural Health Challenge / Rural Tech Catalyst Fund",
+        "desc": "$5M total across up to 12 organizations, non-dilutive, zero equity. Per-company ceiling is set by product type: up to $375K software and light digital tools, $450K connected devices and remote monitoring, $670K hardware or regulated devices. Paid in four parts (20% kickoff, 20% technical validation, 25% Delaware deployment, 35% measured outcome), all by Sept 30, 2027. Track 1 covers continuity of care between encounters, including aging-related independence and caregiver support. Applicants must be US-based and US-owned, founded under 10 years ago, have raised under $50M, and sit between proof of concept (TRL 4+) and MVP - not fully commercial.",
+        "due": "Part 1 due Jan 15, 2027, 5:00 pm ET (rolling review)",
+        "name": "Delaware Rural Health Challenge - Rural Tech Catalyst Fund",
         "tags": [
-          "tech"
+          "tech",
+          "chronic",
+          "aging"
         ],
-        "url": "https://www.choosedelaware.com/why-delaware/innovation/catalyst-fund/"
+        "url": "https://www.delawareruralhealth.com/"
       },
       {
-        "name": "DCF Value-Based Care Readiness Grants (Kent and Sussex)",
-        "due": "Rolling: Jan 11, Feb 11, Feb 28, 2027 (noon ET)",
         "desc": "About $13M in rolling grants of $50K to $5M through the Delaware Community Foundation for value-based care readiness, including prevention and proactive chronic-condition management. Community-based organizations apply; Vivo would be a partner.",
+        "due": "Rolling: Jan 11, Feb 11, Feb 28, 2027 (noon ET)",
+        "name": "DCF Value-Based Care Readiness Grants (Kent and Sussex)",
         "tags": [
           "chronic"
         ],
@@ -472,11 +482,12 @@
       }
     ],
     "rhtpEmail": "dhssinfo@delaware.gov",
+    "sourceUrl": "https://www.delawareruralhealth.com/",
     "state": "Delaware",
     "vendorEligible": "Yes",
     "vivoFit": "Yes",
-    "vivoFitWhy": "As a catalyst application, with a caveat. The eligibility language is the cleanest anywhere, but the stated product focus is consumer-facing technology such as remote monitoring and wearables, so a bid would land better paired with a device partner. Nothing else in Delaware fits: its 15 initiatives contain no aging content, and its other vendor lines are telehealth hardware and food.",
-    "whatItIs": "$160M across 15 initiatives. The relevant piece is the Delaware Rural Health Challenge: a $5M accelerator run by Delaware Prosperity Partnership that recruits US startups directly and pays them against milestones."
+    "vivoFitWhy": "Track 1 is a direct scope hit: continuity of care between encounters, with 'aging-related independence and caregiver support' named in its own bullet list alongside chronic condition self-management, and a requirement that solutions be consumer-facing, technology-driven, evidence-based and measurable. The open question is the maturity gate, not the fit - the program wants proof of concept through MVP, TRL 4 or higher, 'not yet a fully commercial product'. Vivo's age (under 10 years) and funding raised (under $50M) pass; the commercial-maturity test needs a direct answer from the program team before investing in Part 2.",
+    "whatItIs": "$160M across 15 initiatives. The live piece is the Delaware Rural Health Challenge: a $5M Rural Tech Catalyst Fund run by FedTech for Delaware Prosperity Partnership that recruits US startups directly, takes no equity, and pays against milestones. Applications opened Dec 7, 2026; Part 1 closes Jan 15, 2027."
   },
   {
     "applicationDeadline": "CLOSED - the six RFAs (033-038) closed June 17, 2026. AWARDS ANNOUNCED Aug 11, 2026 (~$188M, 80+ awards); AHCA's statutory deadline to finalize all awards is Sept 30, 2026. No next round posted as of Sept 28, 2026; AHCA's 'Coming Soon' RFQ/RFA tiles remain commented out of the live page.",
@@ -1680,9 +1691,9 @@
     "requiresPartnerNote": "Grant money flows through 27 regional hubs to Missouri providers; a hub decides who is in.",
     "rfps": [
       {
-        "name": "Digital Innovation (Category 4)",
-        "due": "Dec 16, 2026 - Jan 13, 2027",
         "desc": "Provider-proposed digital health projects scored on CMS metrics such as A1c above 9%, uncontrolled blood pressure, and ER visits for chronic disease flare-ups. One-year funding, 20% match (a third party may supply it, subject to State approval), no published cap. The applicant must be a Missouri rural provider with a certified EHR and an active FHIR R4 or HIE connection; a vendor cannot apply on its own but may help prepare the application.",
+        "due": "Dec 16, 2026 - Jan 13, 2027",
+        "name": "Digital Innovation (Category 4)",
         "tags": [
           "tech",
           "chronic"
@@ -1690,18 +1701,18 @@
         "url": "https://dss.mo.gov/mhd/rural-health/backbone"
       },
       {
-        "name": "Digital Backbone and Ambient AI (Categories 1-3)",
-        "due": "Closes Dec 16, 2026",
         "desc": "EHR, interoperability, and Ambient AI support for rural providers, sorted by digital maturity.",
+        "due": "Closes Dec 16, 2026",
+        "name": "Digital Backbone and Ambient AI (Categories 1-3)",
         "tags": [
           "tech"
         ],
         "url": "https://dss.mo.gov/mhd/rural-health/backbone"
       },
       {
-        "name": "Workforce Retention and Enablers",
-        "due": "Closed Nov 22, 2026",
         "desc": "About $11M through the hubs for recruiting and retaining rural staff.",
+        "due": "Closed Nov 22, 2026",
+        "name": "Workforce Retention and Enablers",
         "url": "https://dss.mo.gov/mhd/rural-health"
       }
     ],
@@ -2474,9 +2485,9 @@
         "url": "https://oklahoma.gov/health/rhtp/rhtp-funding.html"
       },
       {
-        "name": "PACE Rural Expansion RFA (OHCA)",
-        "due": "Jan 15, 2027 - operators only",
         "desc": "About $3.25M to develop three to six rural PACE centers. PACE operators apply; Vivo would subcontract with the winners.",
+        "due": "Jan 15, 2027 - operators only",
+        "name": "PACE Rural Expansion RFA (OHCA)",
         "tags": [
           "aging"
         ],
